@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Flen: processos enxutos e tecnologia</title>
+<meta name="description" content="Consultoria em processos, projetos, treinamentos e desenvolvimento de sistemas para pequenas e médias empresas.">
+<meta name="theme-color" content="#004d43">
+<link rel="canonical" href="https://flen.com.br/">
+<meta property="og:title" content="Flen: processos enxutos e tecnologia">
+<meta property="og:description" content="Consultoria em processos, projetos, treinamentos e desenvolvimento de sistemas para pequenas e médias empresas.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://flen.com.br/">
+<meta property="og:image" content="https://flen.com.br/compartilhar.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="geist.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Geist;src:url(geist.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light;--verde:#004d43;--fundo:#003a33;--suave:#b9ddd5;--laranja:#f47230;--tinta:#10231f;--texto:#41544f;--linha:#d5e0dd}
+*{box-sizing:border-box;margin:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{background:#fff;color:var(--tinta);font:17px/1.6 Geist,system-ui,sans-serif;overflow-x:clip}
+.dentro{width:100%;max-width:1200px;margin-inline:auto;padding-inline:max(20px,4vw)}
+a{color:inherit;text-underline-offset:5px}
+a:focus-visible{outline:3px solid var(--laranja);outline-offset:4px;border-radius:4px}
+h1,h2{line-height:1.08;letter-spacing:-.03em;font-weight:650;text-wrap:balance}
+h1{font-size:clamp(36px,5.4vw,62px);max-width:17ch}
+h2{font-size:clamp(30px,3.8vw,44px);max-width:20ch}
+h3{font-size:22px;line-height:1.25;letter-spacing:-.015em;font-weight:650}
+.topo{background:var(--verde);color:#fff;min-height:min(100svh,860px);display:flex;flex-direction:column}
+header{padding-block:22px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 28px}
+.marca{font-size:34px;font-weight:700;letter-spacing:-.04em;line-height:1;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:0 26px}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;color:var(--suave);font-weight:500}
+nav a:hover{color:#fff}
+.desenho{flex:1;display:flex;align-items:center}
+svg{display:block;width:100%;height:auto;min-height:190px;max-height:44vh}
+.curto{display:none}
+.abre{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 64px;align-items:end;padding-bottom:clamp(36px,6vh,64px)}
+.abre p{color:var(--suave);max-width:44ch}
+.botao{display:inline-flex;align-items:center;min-height:52px;margin-top:22px;padding:10px 26px;border-radius:26px;background:var(--laranja);color:#1d0c02;font-weight:650;text-decoration:none}
+.botao:hover{background:#ff8a4d}
+section{padding-block:clamp(56px,8vw,104px)}
+.faz{list-style:none;padding:0;margin-top:clamp(28px,4vw,52px)}
+.faz li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:8px 48px;padding-block:28px;border-top:1px solid var(--linha)}
+.faz p,.sis p{color:var(--texto);max-width:60ch}
+.como{background:#eaf4f1}
+.passos{list-style:none;padding:0;margin-top:clamp(36px,5vw,60px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.passos li{position:relative;padding:34px 28px 0 0}
+.passos li::before{content:"";position:absolute;top:8px;left:0;right:0;height:4px;background:var(--verde)}
+.passos li::after{content:"";position:absolute;top:0;left:0;width:20px;height:20px;border-radius:50%;background:var(--verde)}
+.passos li:last-child::before{right:auto;width:0}
+.passos li:last-child::after{background:var(--laranja)}
+.passos p{color:var(--texto);margin-top:8px}
+.sis .dentro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:32px 48px}
+.sis article+article{margin-top:32px;padding-top:32px;border-top:1px solid var(--linha)}
+.sis h3+p{margin-top:8px}
+.sis .fase{color:#a83f06;font-weight:600;font-size:15px}
+.fala{background:var(--fundo);color:#fff}
+.fala p{color:var(--suave);max-width:52ch;margin-top:18px}
+.email{display:inline-flex;align-items:center;min-height:48px;margin-top:24px;font-size:clamp(21px,3.4vw,34px);font-weight:600;letter-spacing:-.02em;text-decoration-color:var(--laranja);overflow-wrap:anywhere}
+footer{background:var(--fundo);color:var(--suave);font-size:15px}
+footer .dentro{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 32px;padding-block:24px 32px;border-top:1px solid #1f5a51}
+@media(max-width:820px){
+.abre,.faz li,.sis .dentro,.passos{grid-template-columns:minmax(0,1fr)}
+.passos li{padding:0 0 32px 40px}
+.passos li::before{top:8px;bottom:-8px;left:8px;right:auto;width:4px;height:auto}
+.passos li:last-child{padding-bottom:0}
+}
+@media(max-width:480px){nav{width:100%;justify-content:space-between;gap:0 12px}.topo{min-height:0}.longo{display:none}.curto{display:block;min-height:0;margin-block:20px 36px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.viaja{display:none}}
+</style>
+</head>
+<body>
+<div class="topo">
+<header class="dentro">
+  <a class="marca" href="/">Flen</a>
+  <nav aria-label="Seções"><a href="#servicos">Serviços</a><a href="#como">Como trabalhamos</a><a href="#sistemas">Sistemas</a></nav>
+</header>
+<div class="desenho">
+<svg class="longo" viewBox="0 0 1200 320" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Uma linha emaranhada que se organiza e segue reta">
+  <path id="linha" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" d="M-20 210C60 210 90 60 180 60S290 250 200 262 90 130 210 100 400 120 380 210 250 290 240 200 330 40 430 70 520 230 440 252 330 170 420 130 540 160 660 160H1040"/>
+  <circle cx="1040" cy="160" r="19" fill="#f47230"/>
+  <circle class="viaja" r="11" fill="#f47230"><animateMotion dur="9s" repeatCount="indefinite"><mpath href="#linha"/></animateMotion></circle>
+</svg>
+<svg class="curto" viewBox="70 30 700 250" role="img" aria-label="Uma linha emaranhada que se organiza e segue reta">
+  <path fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" d="M-20 210C60 210 90 60 180 60S290 250 200 262 90 130 210 100 400 120 380 210 250 290 240 200 330 40 430 70 520 230 440 252 330 170 420 130 540 160 660 160H715"/>
+  <circle cx="715" cy="160" r="22" fill="#f47230"/>
+</svg>
+</div>
+<div class="dentro abre">
+  <h1>Processos mais simples, sistemas que ajudam.</h1>
+  <div>
+    <p>A Flen organiza o trabalho da sua empresa e desenvolve os sistemas que ela usa no dia a dia.</p>
+    <a class="botao" href="mailto:flensystem@gmail.com?subject=Contato%20pelo%20site">Fale com a gente</a>
+  </div>
+</div>
+</div>
+<main>
+<section id="servicos"><div class="dentro">
+  <h2>O que fazemos</h2>
+  <ul class="faz">
+    <li><h3>Consultoria em processos</h3><p>Mapeamos como o trabalho acontece hoje, tiramos etapas que não agregam e deixamos o novo jeito de fazer padronizado, com melhoria contínua.</p></li>
+    <li><h3>Desenvolvimento de sistemas</h3><p>Criamos sistemas sob medida, ligamos as ferramentas que você já usa e automatizamos tarefas repetitivas.</p></li>
+    <li><h3>Projetos</h3><p>Planejamos e acompanhamos a mudança do início à entrega, com escopo, prazo e responsáveis claros.</p></li>
+    <li><h3>Treinamentos</h3><p>Preparamos a equipe para trabalhar com os novos processos e sistemas e para continuar melhorando depois.</p></li>
+  </ul>
+</div></section>
+<section id="como" class="como"><div class="dentro">
+  <h2>Primeiro o processo, depois o sistema</h2>
+  <ol class="passos">
+    <li><h3>Entender</h3><p>Conversamos com quem faz o trabalho e vemos onde ele trava.</p></li>
+    <li><h3>Simplificar</h3><p>Cortamos retrabalho, espera e controles em duplicidade.</p></li>
+    <li><h3>Construir</h3><p>Desenvolvemos ou ajustamos o sistema para o processo já organizado.</p></li>
+    <li><h3>Acompanhar</h3><p>Treinamos a equipe, medimos o resultado e corrigimos o que for preciso.</p></li>
+  </ol>
+</div></section>
+<section id="sistemas" class="sis"><div class="dentro">
+  <h2>Nossos sistemas</h2>
+  <div>
+    <article><p class="fase">Em desenvolvimento</p><h3>Financeiro para pequenas empresas</h3><p>Contas a pagar e a receber num só lugar, pensado para funcionar junto com o contador.</p></article>
+    <article><p class="fase">Em desenvolvimento</p><h3>Finanças da casa</h3><p>Gastos, cartões, contas fixas e planejamento da família, no celular e no computador.</p></article>
+  </div>
+</div></section>
+<section class="fala" id="contato"><div class="dentro">
+  <h2>Conte o que está travando na sua empresa</h2>
+  <p>Escreva com suas palavras. Se quiser, diga o que a empresa faz e qual tarefa mais toma tempo hoje.</p>
+  <a class="email" href="mailto:flensystem@gmail.com?subject=Contato%20pelo%20site">flensystem@gmail.com</a>
+</div></section>
+</main>
+<footer><div class="dentro"><span>Flen · Processos Enxutos &amp; Tecnologia</span><span>Este site não usa cookies nem formulários.</span></div></footer>
+</body>
+</html>
